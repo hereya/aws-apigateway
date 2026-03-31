@@ -1,5 +1,5 @@
 name: hereya/aws-apigateway
-version: 0.1.0
+version: 0.1.1
 description: "Provisions a shared HTTP API Gateway with wildcard custom domain for multi-tenant app platform."
 visibility: public
 iac: cdk
